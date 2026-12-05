@@ -1,6 +1,6 @@
 # persian-spam-detector
 
-Persian SMS spam classifier: TF-IDF + logistic regression.
+Persian SMS spam classifier: TF-IDF and bge-m3 embeddings + logistic regression.
 
 ## Data
 
@@ -16,3 +16,4 @@ Split: 80/20, stratified, random_state=42 (1523 test messages). Single run, so s
 |---|---|---|---|
 | TF-IDF + LogReg | 0.936 | 0.87 | 0.97 |
 | TF-IDF + LogReg (class_weight=balanced) | 0.931 | 0.93 | 0.93 |
+| bge-m3 embeddings + LogReg (class_weight=balanced) | 0.946 | 0.95 | 0.95 |
