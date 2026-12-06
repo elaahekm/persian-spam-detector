@@ -37,3 +37,14 @@ curl -X POST http://127.0.0.1:8000/predict \
 ```
 
 Response: `{"label": 1, "result": "spam"}`
+
+## Error analysis
+
+On the 1523 test messages, the bge-m3 + LogReg (balanced) model makes 83 errors:
+
+- 55 spam messages predicted as ham (missed spam)
+- 28 ham messages predicted as spam (false alarms)
+
+From reading the missed spam, most of them look like advertising messages written in a normal tone. This is a manual impression from reading about 10 messages, not a measured result.
+
+Reproduce: `python error_analysis.py` (writes `errors.txt`).

@@ -4,3 +4,4 @@ emb.npy
 labels.npy
 model.joblib
 __pycache__/
+errors.txt
