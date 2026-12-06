@@ -2,3 +2,5 @@ venv/
 data.json
 emb.npy
 labels.npy
+model.joblib
+__pycache__/
